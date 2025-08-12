@@ -1,5 +1,19 @@
 # Shift Left Strategy (Early Testing)
-Shift Left focuses on integrating testing early in the software development lifecycle (SDLC) to catch defects sooner and reduce costs. Best practices include:
+Shift Left focuses on integrating testing early in the software development lifecycle (SDLC) to catch defects sooner and reduce costs. 
+# Key Benefits of Shift Left and Shift Right
+Shift Left: **Reduces defects, lowers costs, and accelerates delivery by catching issues early.**
+Shift Right: **Improves user experience, ensures system resilience, and provides real-world feedback for continuous improvement.**
+By combining both strategies, organizations can achieve a holistic approach to quality assurance, ensuring software is both well-tested during development and continuously monitored and improved in production.
+
+Regenerate
+Copy
+Good response
+Bad response
+
+
+Note im not reinventing the wheel and here some good references -
+https://snyk.io/articles/shift-left-testing/
+
 
 # Collaborative Requirements Analysis  
 Involve QA teams during requirement gathering to identify testable scenarios early.
