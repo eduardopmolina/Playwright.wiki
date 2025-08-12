@@ -6,7 +6,9 @@ Shift Left: **Reduces defects, lowers costs, and accelerates delivery by catchin
 Shift Right: **Improves user experience, ensures system resilience, and provides real-world feedback for continuous improvement.**
 By combining both strategies, organizations can achieve a holistic approach to quality assurance, ensuring software is both well-tested during development and continuously monitored and improved in production.
 
-Note im not reinventing the wheel and here some good references -
+![alt](https://cloudbuilder.in/blogs/2021/04/02/shift-left-testing-1/)
+
+Some good references -
 https://snyk.io/articles/shift-left-testing/
 https://testautomationu.applitools.com/
 
