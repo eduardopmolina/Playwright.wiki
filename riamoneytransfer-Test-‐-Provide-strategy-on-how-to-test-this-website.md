@@ -24,7 +24,8 @@ Shift Right focuses on testing in production and post-release to gather real-wor
 Roll out features to a small subset of users to monitor performance and stability.
 Use feature flags to toggle features on/off without redeploying.
 
-# Monitoring and Observability (Logs, Metrics, Traces for proper investitagtio, analytics and end to end visibility.)  
+# Monitoring and Observability 
+(Logs, Metrics, Traces for proper investitagtio, analytics and end to end visibility.)  
 Implement robust monitoring tools (e.g., Prometheus, Grafana, DataDog, Azure Monitoring) to track application health.
 Use logging and tracing (e.g., ELK Stack, OpenTelemetry) to diagnose issues.
 A/B Testing  
@@ -51,6 +52,7 @@ Requirement Analysis
 
 Understand the core functionalities, user flows, and business requirements.
 Identify key features such as user registration, transfer process, currency options, and customer support.
+
 # Test Planning
 Define scope, objectives, resources, schedule, and deliverables.
 Determine the types of testing to be performed.
