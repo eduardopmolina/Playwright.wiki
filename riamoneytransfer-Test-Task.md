@@ -4,10 +4,10 @@ User Story: As a customer, I would like to enter the destination country and tra
 
 https://www.riamoneytransfer.com/en-us/
 
-# a. [Provide strategy on how to test this website.](https://github.com/eduardopmolina/Playwright/wiki/riamoneytransfer-Test-%E2%80%90-Provide-strategy-on-how-to-test-this-website)
+## # a. [Provide strategy on how to test this website.](https://github.com/eduardopmolina/Playwright/wiki/riamoneytransfer-Test-%E2%80%90-Provide-strategy-on-how-to-test-this-website)
 
-# b. [Create the test cases for pre-order entry form.](https://github.com/eduardopmolina/Playwright/wiki/riamoneytransfer-Test-%E2%80%90-Create-the-test-cases-for-pre%E2%80%90order-entry-form.)
+## # b. [Create the test cases for pre-order entry form.](https://github.com/eduardopmolina/Playwright/wiki/riamoneytransfer-Test-%E2%80%90-Create-the-test-cases-for-pre%E2%80%90order-entry-form.)
 
-# c. [ Please list down any defects found on this module.](https://github.com/eduardopmolina/Playwright/wiki/riamoneytransfer-Test-%E2%80%90-Please-list-down-any-defects-found-on-this-module.)
+## # c. [ Please list down any defects found on this module.](https://github.com/eduardopmolina/Playwright/wiki/riamoneytransfer-Test-%E2%80%90-Please-list-down-any-defects-found-on-this-module.)
 
 <img width="516" height="658" alt="image" src="https://github.com/user-attachments/assets/30989b87-c35c-4d1f-b344-4a737b701f2c" />
