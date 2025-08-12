@@ -71,39 +71,39 @@ Language and locale options.
 ## Usability Testing
 Assess user interface and user experience for intuitiveness and ease of navigation.
 
-## # Compatibility Testing
+## Compatibility Testing
 Test across multiple browsers (Chrome, Firefox, Edge, Safari).
 Test on various devices (desktops, tablets, smartphones).
 
-## # Performance Testing
+## Performance Testing
 Test load handling with multiple users.
 Check website response times.
 Identify bottlenecks during high traffic.
 
-## # Security Testing
+## Security Testing
 Verify secure data transmission (SSL/TLS).
 Test for vulnerabilities such as SQL injection, XSS, CSRF.
 Validate login and authentication security.
 
-## # Localization and Internationalization Testing
+## Localization and Internationalization Testing
 Ensure language translations are accurate.
 Verify currency conversions and regional settings.
 
-## # Accessibility Testing
+## Accessibility Testing
 Ensure compliance with accessibility standards (WCAG).
 
-## # Regression Testing
+## Regression Testing
 Re-test after bug fixes or updates to ensure no new issues are introduced.
 
-## # Test Environment Setup
+## Test Environment Setup
 Set up test servers and data.
 Prepare testing tools and automation scripts if applicable.
 
-## # Test Data Preparation
+## Test Data Preparation
 Create test accounts and transaction data.
 Prepare edge cases and invalid data inputs.
 
-## # Execution of Tests
+## Execution of Tests
 Perform manual and automated testing as applicable.
 Log defects and track issue resolution.
 Reporting and Feedback
