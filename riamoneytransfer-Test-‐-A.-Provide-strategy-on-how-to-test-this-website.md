@@ -18,6 +18,8 @@ Involve QA teams during requirement gathering to identify testable scenarios ear
 Use techniques like Behavior-Driven Development (BDD) to create shared understanding.
 Unit Testing and Test-Driven Development (TDD)  
 
+# Use AI to your advantage!
+
 Developers write unit tests before or alongside code to ensure functionality.
 Automate unit tests to run with every build.
 Continuous Integration (CI)  
