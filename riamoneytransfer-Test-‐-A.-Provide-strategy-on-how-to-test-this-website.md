@@ -16,9 +16,7 @@ https://cloudbuilder.in/blogs/2021/04/02/shift-left-testing-1/
 # Collaborative Requirements Analysis  
 Involve QA teams during requirement gathering to identify testable scenarios early.
 Use techniques like Behavior-Driven Development (BDD) to create shared understanding.
-Unit Testing and Test-Driven Development (TDD)  
-
-# Use AI to your advantage!
+Unit Testing and Test-Driven Development (TDD) 
 
 Developers write unit tests before or alongside code to ensure functionality.
 Automate unit tests to run with every build.
@@ -33,6 +31,7 @@ Incorporate security testing early, such as static application security testing 
 Shift Right Strategy (Testing in Production)
 Shift Right focuses on testing in production and post-release to gather real-world feedback and improve quality. Best practices include:
 
+# Use AI to your advantage!
 # Releases Test Validation and Feature Flags  
 
 Roll out features to a small subset of users to monitor performance and stability.
