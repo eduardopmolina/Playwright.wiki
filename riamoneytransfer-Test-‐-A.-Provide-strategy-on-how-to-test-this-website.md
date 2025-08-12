@@ -5,13 +5,13 @@ Shift Left focuses on integrating testing early in the software development life
 Shift Left: **Reduces defects, lowers costs, and accelerates delivery by catching issues early.**
 Shift Right: **Improves user experience, ensures system resilience, and provides real-world feedback for continuous improvement.**
 By combining both strategies, organizations can achieve a holistic approach to quality assurance, ensuring software is both well-tested during development and continuously monitored and improved in production.
+<img width="1878" height="921" alt="image" src="https://github.com/user-attachments/assets/2ef5a5aa-8a8a-4633-934c-507fee5c9209" />
 
-![alt](https://cloudbuilder.in/blogs/2021/04/02/shift-left-testing-1/)
 
 Some good references -
 https://snyk.io/articles/shift-left-testing/
 https://testautomationu.applitools.com/
-
+https://cloudbuilder.in/blogs/2021/04/02/shift-left-testing-1/
 
 # Collaborative Requirements Analysis  
 Involve QA teams during requirement gathering to identify testable scenarios early.
