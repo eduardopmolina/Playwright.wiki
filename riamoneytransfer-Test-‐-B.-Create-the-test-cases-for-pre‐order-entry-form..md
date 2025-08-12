@@ -1,4 +1,5 @@
-Functional Testing: This will be the primary focus, ensuring that the core functionality of entering data, calculating exchange rates and fees, and proceeding with the transaction works as expected.
+# Functional Testing
+This will be the primary focus, ensuring that the core functionality of entering data, calculating exchange rates and fees, and proceeding with the transaction works as expected.
 Boundary Value Testing: Focus on the edges of input fields (minimum and maximum amounts)
 Equivalence Partitioning: Testing valid, invalid, and boundary values for the currency and amount fields.
 Error Handling: Ensure that error messages are displayed correctly and are user-friendly when invalid data is entered.
