@@ -1,1 +1,1 @@
-There is much more to a test strategy and CI/CD, best of tools/practices for ones tools, runbooks, playbooks, great team colaboration! etc... I can bring years fo exprience in many of these areas abdif given the change that improvement will be felt. Cheers, Ed
+There is much more to a test strategy and CI/CD, best of tools/practices for ones specific software, runbooks, playbooks, great team colaboration! etc... I can bring years of exprience in many of these areas and if given the chance, that improvement will be felt. Cheers, Ed
