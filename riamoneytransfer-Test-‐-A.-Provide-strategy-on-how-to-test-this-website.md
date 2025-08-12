@@ -19,7 +19,7 @@ Incorporate security testing early, such as static application security testing 
 Shift Right Strategy (Testing in Production)
 Shift Right focuses on testing in production and post-release to gather real-world feedback and improve quality. Best practices include:
 
-# Canary Releases and Feature Flags  
+# Releases Test Validation and Feature Flags  
 
 Roll out features to a small subset of users to monitor performance and stability.
 Use feature flags to toggle features on/off without redeploying.
