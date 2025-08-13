@@ -1,6 +1,6 @@
 # Shift Left Strategy (Early Testing)
 Shift Left focuses on integrating testing early in the software development lifecycle (SDLC) to catch defects sooner and reduce costs. 
-# COCD
+# CICD
 <img width="1696" height="1061" alt="image" src="https://github.com/user-attachments/assets/0c6fff20-3866-41e8-8152-cb67711893f0" />
 
 
