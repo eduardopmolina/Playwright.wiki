@@ -9,6 +9,7 @@ By combining both strategies, organizations can achieve a holistic approach to q
 
 
 Some good references -
+https://www.datadoghq.com/blog/shift-left-testing-best-practices/
 https://snyk.io/articles/shift-left-testing/
 https://testautomationu.applitools.com/
 https://cloudbuilder.in/blogs/2021/04/02/shift-left-testing-1/
